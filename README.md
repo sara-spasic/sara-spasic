@@ -30,10 +30,13 @@
 
 🔐 FileCryptApp 
 File encryption with integrity verification and TCP/IP communication  
+
 🤝 GetATeam  
 Web platform for team collaboration with a REST API and database design (Node.js, MySQL). Worked on backend development and contributed to React frontend components.
+
 🌍 GoAbroad  
 Social platform for student exchange with real-time features (FastAPI, Neo4j, Redis). Worked on backend development, graph data modeling, and parts of the React frontend. Containerized with Docker.
+
 🧪 .NET Testing Project  
 Worked on backend functionality and end-to-end testing using Playwright. Focused on validating application behavior through automated tests.
 
