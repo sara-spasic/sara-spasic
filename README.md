@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Sara 👋
 
-<!--
-**sara-spasic/sara-spasic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CS student at Faculty of Electronic Engineering  
+💻 Experience building software systems  
+🔐 Interested in systems, networking, and security  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🛠 Technologies
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+
+---
+
+## 📌 Projects
+
+🔐 FileCryptApp 
+File encryption with integrity verification and TCP/IP communication  
+🤝 GetATeam  
+Web platform for team collaboration with a REST API and database design (Node.js, MySQL). Worked on backend development and contributed to React frontend components.
+🌍 GoAbroad  
+Social platform for student exchange with real-time features (FastAPI, Neo4j, Redis). Worked on backend development, graph data modeling, and parts of the React frontend. Containerized with Docker.
+🧪 .NET Testing Project  
+Worked on backend functionality and end-to-end testing using Playwright. Focused on validating application behavior through automated tests.
+
+---
+
+## 🌱 Currently
+
+- Improving system-level knowledge  
+- Learning more about networking and security  
+- Practicing SOC analysis and incident investigation
+---
+
+## 📫 Contact
+
+- TryHackMe: https://tryhackme.com/p/SaraaS
+
 -->
