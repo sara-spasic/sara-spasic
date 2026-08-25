@@ -40,12 +40,6 @@ Client-server image processing application developed in C# using gRPC, with a cu
 **E-commerce Data Processing**  
 Near real-time processing and analysis of simulated e-commerce transactions using Apache Spark, Google BigQuery, and Power BI.
 
-**Data Mart & OLAP**  
-Data Mart and OLAP solution for e-commerce data using Apache NiFi, Oracle, and Power BI.
-
-**Breast Cancer Classification**  
-Comparison of J48, Naive Bayes, and Random Forest models using the Wisconsin Diagnostic Breast Cancer dataset in Weka.
-
 **GetATeam**  
 Web platform for team collaboration with a REST API and database design (Node.js, MySQL). Worked on backend development and contributed to React frontend components.
 
